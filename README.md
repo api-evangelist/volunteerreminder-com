@@ -1,4 +1,4 @@
-# volunteerreminder-com
+# Tall Timbers Group LLC
 
 <!-- API-EVANGELIST-PROVENANCE:BEGIN -->
 > ### About this repository
@@ -64,5 +64,141 @@
 > Full detail: **[Where this data comes from](https://apievangelist.com/about/where-our-data-comes-from)**
 <!-- API-EVANGELIST-PROVENANCE:END -->
 
-volunteerreminder-com is a company surfaced via the API Evangelist harvest backlog (source: mcp-registry) and added to the network as a stub for full-pipeline profiling.
-- https://volunteerreminder.com/
+VolunteerReminder provides automated volunteer shift reminders via text, email, and calendar invites. It helps organizations reduce no‑shows by sending scheduled shift notifications. Plans start at $3/month, with SMS included in higher tiers. The service is offered by Tall Timbers Group LLC and targets nonprofits and volunteer‑based groups.
+
+**Areas:** Company
+
+## Tall Timbers Group LLC on APIs.io
+
+Everything profiled for Tall Timbers Group LLC is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/volunteerreminder-com/](https://apis.io/providers/volunteerreminder-com/)** — or go straight to one of the APIs or properties below.
+
+### APIs (9)
+
+- [Tall Timbers Group LLC Account API](https://apis.io/apis/volunteerreminder-com/volunteerreminder-com-account-api/) — Plan, entitlements, reminder mode, and usage.
+- [Tall Timbers Group LLC Billing API](https://apis.io/apis/volunteerreminder-com/volunteerreminder-com-billing-api/) — Hand the human a Stripe Checkout URL to subscribe — the agent never takes payment.
+- [Tall Timbers Group LLC Contacts API](https://apis.io/apis/volunteerreminder-com/volunteerreminder-com-contacts-api/) — Volunteer roster and per-schedule roster assignment.
+- [Tall Timbers Group LLC Imports API](https://apis.io/apis/volunteerreminder-com/volunteerreminder-com-imports-api/) — Parse a pasted volunteer roster + schedule (CSV or table) and preview or create contacts, schedules, and assignments. Does not change reminder mode.
+- [Tall Timbers Group LLC Keys API](https://apis.io/apis/volunteerreminder-com/volunteerreminder-com-keys-api/) — Scoped API-key minting, listing, and revocation.
+- [Tall Timbers Group LLC Pricing API](https://apis.io/apis/volunteerreminder-com/volunteerreminder-com-pricing-api/) — Public plan catalog (no authentication).
+- [Tall Timbers Group LLC Reminders API](https://apis.io/apis/volunteerreminder-com/volunteerreminder-com-reminders-api/) — Reminder lead times, channel availability, open days, and send history.
+- [Tall Timbers Group LLC Schedules API](https://apis.io/apis/volunteerreminder-com/volunteerreminder-com-schedules-api/) — Recurring volunteer schedules, occurrences, and previews.
+- [Tall Timbers Group LLC Signups API](https://apis.io/apis/volunteerreminder-com/volunteerreminder-com-signups-api/) — Public agent signup (pending human email verification).
+
+### Published properties
+
+Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
+
+#### Agentic access (1)
+
+Which operations an agent can call, which act, and which need a human in the loop.
+
+- [Tall Timbers Group LLC Agentic Access](https://apis.io/agentic-access/volunteerreminder-com/volunteerreminder-com-agentic-access/)
+
+#### JSON Schema (6)
+
+The data models the API reads and writes.
+
+- [AccountResponse](https://apis.io/schemas/volunteerreminder-com/volunteerreminder-com-account-response/)
+- [PutReminderSettingsRequest](https://apis.io/schemas/volunteerreminder-com/volunteerreminder-com-put-reminder-settings-request/)
+- [Schedule](https://apis.io/schemas/volunteerreminder-com/volunteerreminder-com-schedule/)
+- [ScheduleCreateRequest](https://apis.io/schemas/volunteerreminder-com/volunteerreminder-com-schedule-create-request/)
+- [SchedulePreviewRequest](https://apis.io/schemas/volunteerreminder-com/volunteerreminder-com-schedule-preview-request/)
+- [ScheduleUpdateRequest](https://apis.io/schemas/volunteerreminder-com/volunteerreminder-com-schedule-update-request/)
+
+#### JSON-LD (1)
+
+Linked-data contexts for the provider's vocabulary.
+
+- [Volunteerreminder Com Context](https://apis.io/jsonld/volunteerreminder-com/volunteerreminder-com-context/)
+
+#### Governance rules (1)
+
+Spectral rulesets for the provider's contracts.
+
+- [Tall Timbers Group LLC API Rules](https://apis.io/rules/volunteerreminder-com/volunteerreminder-com-rules/)
+
+#### Security (2)
+
+Authentication, trust centre, and vulnerability disclosure.
+
+- [Tall Timbers Group LLC Authentication](https://apis.io/security/volunteerreminder-com/volunteerreminder-com-authentication/)
+- [Tall Timbers Group LLC Domain Security](https://apis.io/security/volunteerreminder-com/volunteerreminder-com-domain-security/)
+
+#### Plans and pricing (1)
+
+Published plans, tiers and prices.
+
+- [Tall Timbers Group LLC Plans Pricing](https://apis.io/plans/volunteerreminder-com/volunteerreminder-com-plans-pricing/)
+
+## Where to find this API
+
+Links to the company's own pages. This repository publishes no copy of their specifications — the canonical document is theirs and lives at the URLs below.
+
+- [Website](https://volunteerreminder.com/)
+- [Getting started](https://volunteerreminder.com/alternatives/volunteerhub)
+- [API reference](https://volunteerreminder.com/docs)
+- [Pricing](https://volunteerreminder.com/pricing)
+- [Support](https://volunteerreminder.com/support)
+- [Security](https://volunteerreminder.com/account/security)
+- [Terms of service](https://volunteerreminder.com/terms)
+- [Privacy policy](https://volunteerreminder.com/privacy)
+
+## API Evangelist rating
+
+**Kin Score 56.7** — strong · rubric 0.30.0 · scored 2026-11-28
+
+| Facet | Score |
+|---|---|
+| Discoverability | 75.0 |
+| Contract quality | 72.3 |
+| Contract governance | 79.1 |
+| Operational transparency | 9.5 |
+| Developer ergonomics | 35.7 |
+| Access clarity | 59.1 |
+
+**Agent readiness 54.2** — agent-ready (gated down from agent-native)
+
+| Agent-readiness dimension | Result |
+|---|---|
+| Spec Presence | yes |
+| Agentic Access | unknown |
+| Reversibility Documented | — |
+| MCP Server | documented (partial credit) |
+| Auth Clarity | served (partial credit) |
+| Idempotency | — |
+| Error Semantics | verified |
+| OpenAPI Examples | verified |
+| Rate Limit Signal | — |
+| Event Surface Described | — |
+| Agent Skills | — |
+| Well Known Catalog | yes |
+| Consent Identity | signal |
+| Agent Card | — |
+| Dry Run Mode | — |
+| Delegated Identity | served (partial credit) |
+| Protected Resource Metadata | verified |
+| Dynamic Client Registration | yes |
+| Agentic Commerce | — |
+| Pagination Ratio | — |
+| Operation Distinctiveness | distinct |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | yes |
+| Unattended Agent Grants | na |
+
+**Regulatory alignment 24.5** — Horizontal (data, software, accessibility, platform)
+
+The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/volunteerreminder-com/](https://apis.io/providers/volunteerreminder-com/).
+
+## How this profile is made
+
+API Evangelist profiles a company's public API surface the way a developer would find it: the website, developer portal and documentation, the specifications it publishes, its public repositories, and its pricing, status and changelog pages. From that it derives the properties above — contracts split per API, workflows, schemas, collections, governance rules, plans and rate limits — and scores them against the published [Kin Score rubric](https://github.com/api-evangelist/kin-score).
+
+The artifacts are published on [APIs.io](https://apis.io), not in this repository. This repository is the public record for Tall Timbers Group LLC: the place to say something is wrong, missing or out of date, and to ask for a re-score or a removal.
+
+## Open an issue
+
+- **Something about this listing** — a wrong description, a missing API, a stale artifact or a question about the rating: [open an issue on this repository](https://github.com/api-evangelist/volunteerreminder-com/issues/new).
+- **A new API, or one that is not in the catalog yet** — [submit it on APIs.io](https://apis.io/add/).
+- **Anything else** — [the APIs.io inbox](https://github.com/api-search/inbox/issues/new) or [info@apievangelist.com](mailto:info@apievangelist.com).
